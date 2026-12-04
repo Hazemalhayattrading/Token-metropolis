@@ -1,5 +1,20 @@
 [
   {
+    "id": "seen-qwen-qwen4-35b-a3b",
+    "date": "2026-12-04",
+    "platform": "qwen",
+    "kind": "model-launch",
+    "title": "Qwen4 35B A3B first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Qwen4 35B A3B — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+    },
+    "model": "Qwen4 35B A3B"
+  },
+  {
     "id": "seen-google-gemini-4-neon",
     "date": "2026-11-18",
     "platform": "gemini",
