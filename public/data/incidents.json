@@ -1,13 +1,13 @@
 [
   {
-    "id": "chatgpt-01m89rgc3stkk2mt53txhfmy4h",
+    "id": "chatgpt-01m91ksa0g2csc3n9hsrbxswjc",
     "platform": "chatgpt",
     "impact": "minor",
-    "title": "Elevated errors with Codex GitHub reviews and pull request merges",
-    "started": "2026-11-25T16:27:02Z",
+    "title": "Elevated error rates in the Agents API",
+    "started": "2026-12-04T22:46:18Z",
     "resolved": null,
     "url": "https://status.openai.com",
     "status": "monitoring",
-    "checked": "2026-11-26T09:35:42.893Z"
+    "checked": "2026-12-05T01:52:14.662Z"
   }
 ]

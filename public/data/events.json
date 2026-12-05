@@ -154,6 +154,20 @@
     }
   },
   {
+    "id": "seen-anthropic-claude-mythos-5-2",
+    "date": "2026-11-09",
+    "platform": "claude",
+    "kind": "model-launch",
+    "title": "Claude Mythos 5.2 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Claude Mythos 5.2 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/anthropic/claude-mythos-5.2"
+    }
+  },
+  {
     "id": "seen-google-gemini-omni-1-2-flash",
     "date": "2026-11-05",
     "platform": "gemini",
@@ -179,6 +193,48 @@
       "title": "Gemini Omni 1.1 Flash — OpenRouter model page",
       "publisher": "OpenRouter",
       "url": "https://openrouter.ai/google/gemini-omni-1.1-flash"
+    }
+  },
+  {
+    "id": "seen-anthropic-claude-mythos-5",
+    "date": "2026-10-29",
+    "platform": "claude",
+    "kind": "model-launch",
+    "title": "Claude Mythos 5 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Claude Mythos 5 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/anthropic/claude-mythos-5"
+    }
+  },
+  {
+    "id": "seen-anthropic-claude-mythos-5-1",
+    "date": "2026-10-29",
+    "platform": "claude",
+    "kind": "model-launch",
+    "title": "Claude Mythos 5.1 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Claude Mythos 5.1 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/anthropic/claude-mythos-5.1"
+    }
+  },
+  {
+    "id": "seen-openai-gpt-5-6-cyber",
+    "date": "2026-10-29",
+    "platform": "chatgpt",
+    "kind": "model-launch",
+    "title": "GPT-5.6 Cyber first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "GPT-5.6 Cyber — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/openai/gpt-5.6-cyber"
     }
   },
   {
