@@ -1,13 +1,13 @@
 [
   {
-    "id": "chatgpt-01m91ksa0g2csc3n9hsrbxswjc",
+    "id": "chatgpt-01m94ftrjs73yw2ap7xeb4wses",
     "platform": "chatgpt",
     "impact": "minor",
-    "title": "Elevated error rates in the Agents API",
-    "started": "2026-12-04T22:46:18Z",
+    "title": "Delayed sign-in verification in ChatGPT",
+    "started": "2026-12-06T01:34:55Z",
     "resolved": null,
     "url": "https://status.openai.com",
-    "status": "monitoring",
-    "checked": "2026-12-05T19:19:05.992Z"
+    "status": "identified",
+    "checked": "2026-12-06T01:44:28.948Z"
   }
 ]
