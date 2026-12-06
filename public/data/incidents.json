@@ -1,13 +1,1 @@
-[
-  {
-    "id": "chatgpt-01m94ftrjs73yw2ap7xeb4wses",
-    "platform": "chatgpt",
-    "impact": "minor",
-    "title": "Delayed sign-in verification in ChatGPT",
-    "started": "2026-12-06T01:34:55Z",
-    "resolved": null,
-    "url": "https://status.openai.com",
-    "status": "identified",
-    "checked": "2026-12-06T01:44:28.948Z"
-  }
-]
+[]
