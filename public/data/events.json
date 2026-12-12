@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-openai-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "platform": "chatgpt",
+    "kind": "model-launch",
+    "title": "GPT-6.3 Astra first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "GPT-6.3 Astra — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+    }
+  },
+  {
     "id": "seen-google-gemini-nano-banana-3",
     "date": "2026-12-08",
     "platform": "gemini",
