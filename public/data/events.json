@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-deepseek-deepseek-v4-1-flash-1214",
+    "date": "2026-12-14",
+    "platform": "deepseek",
+    "kind": "model-launch",
+    "title": "DeepSeek V4.1 Flash 1214 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "DeepSeek V4.1 Flash 1214 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    }
+  },
+  {
     "id": "seen-openai-gpt-6-3-astra",
     "date": "2026-12-11",
     "platform": "chatgpt",
