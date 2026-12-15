@@ -1,13 +1,24 @@
 [
   {
-    "id": "chatgpt-01m9rnr3b60ngc52dm88nq673r",
+    "id": "chatgpt-01m9ve1pe09rnxst33pt0ztxpt",
     "platform": "chatgpt",
     "impact": "minor",
-    "title": "Elevated error rates in ChatGPT, Codex",
-    "started": "2026-12-13T21:43:07Z",
+    "title": "Delays opening and sharing files in ChatGPT",
+    "started": "2026-12-14T23:26:17Z",
     "resolved": null,
     "url": "https://status.openai.com",
     "status": "monitoring",
-    "checked": "2026-12-14T15:43:37.750Z"
+    "checked": "2026-12-15T12:43:47.941Z"
+  },
+  {
+    "id": "chatgpt-01m9whgef3x6gw7ep189wbz7a3",
+    "platform": "chatgpt",
+    "impact": "minor",
+    "title": "Elevated errors with Responses API background mode",
+    "started": "2026-12-15T09:46:00Z",
+    "resolved": null,
+    "url": "https://status.openai.com",
+    "status": "monitoring",
+    "checked": "2026-12-15T12:43:47.941Z"
   }
 ]
