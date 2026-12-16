@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-qwen-qwen3-8-flash-next",
+    "date": "2026-12-15",
+    "platform": "qwen",
+    "kind": "model-launch",
+    "title": "Qwen3.8 Flash Next first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Qwen3.8 Flash Next — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
+    }
+  },
+  {
     "id": "seen-deepseek-deepseek-v4-1-flash-1214",
     "date": "2026-12-14",
     "platform": "deepseek",

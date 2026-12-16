@@ -1,24 +1,13 @@
 [
   {
-    "id": "chatgpt-01m9ve1pe09rnxst33pt0ztxpt",
+    "id": "chatgpt-01m9xp3aveke64amnnwtr9t4tc",
     "platform": "chatgpt",
     "impact": "minor",
-    "title": "Delays opening and sharing files in ChatGPT",
-    "started": "2026-12-14T23:26:17Z",
+    "title": "Some private plugin skills may not load in ChatGPT",
+    "started": "2026-12-15T20:25:28Z",
     "resolved": null,
     "url": "https://status.openai.com",
-    "status": "monitoring",
-    "checked": "2026-12-15T12:43:47.941Z"
-  },
-  {
-    "id": "chatgpt-01m9whgef3x6gw7ep189wbz7a3",
-    "platform": "chatgpt",
-    "impact": "minor",
-    "title": "Elevated errors with Responses API background mode",
-    "started": "2026-12-15T09:46:00Z",
-    "resolved": null,
-    "url": "https://status.openai.com",
-    "status": "monitoring",
-    "checked": "2026-12-15T12:43:47.941Z"
+    "status": "identified",
+    "checked": "2026-12-16T06:36:50.699Z"
   }
 ]
