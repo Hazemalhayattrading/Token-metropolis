@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "chatgpt-01ma5bnv2rzzf6br4wxdgv5ecd",
+    "platform": "chatgpt",
+    "impact": "minor",
+    "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+    "started": "2026-12-18T19:57:15Z",
+    "resolved": null,
+    "url": "https://status.openai.com",
+    "status": "monitoring",
+    "checked": "2026-12-18T20:38:36.932Z"
+  }
+]

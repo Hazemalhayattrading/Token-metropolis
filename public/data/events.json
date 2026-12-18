@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-google-gemini-helium",
+    "date": "2026-12-18",
+    "platform": "gemini",
+    "kind": "model-launch",
+    "title": "Gemini Helium first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Gemini Helium — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/google/gemini-helium"
+    }
+  },
+  {
     "id": "seen-qwen-qwen3-8-flash-next",
     "date": "2026-12-15",
     "platform": "qwen",
