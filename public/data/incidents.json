@@ -1,13 +1,1 @@
-[
-  {
-    "id": "chatgpt-01m9xp3aveke64amnnwtr9t4tc",
-    "platform": "chatgpt",
-    "impact": "minor",
-    "title": "Some private plugin skills may not load in ChatGPT",
-    "started": "2026-12-15T20:25:28Z",
-    "resolved": null,
-    "url": "https://status.openai.com",
-    "status": "identified",
-    "checked": "2026-12-16T06:36:50.699Z"
-  }
-]
+[]
