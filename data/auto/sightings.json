@@ -1,5 +1,50 @@
 [
   {
+    "id": "seen-anthropic-claude-opus-5-6",
+    "date": "2026-12-21",
+    "platform": "claude",
+    "kind": "model-launch",
+    "title": "Claude Opus 5.6 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Claude Opus 5.6 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
+    "model": "Claude Opus 5.6"
+  },
+  {
+    "id": "seen-anthropic-claude-sonnet-5-6",
+    "date": "2026-12-21",
+    "platform": "claude",
+    "kind": "model-launch",
+    "title": "Claude Sonnet 5.6 first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Claude Sonnet 5.6 — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    "model": "Claude Sonnet 5.6"
+  },
+  {
+    "id": "seen-openai-gpt-6-2-cyber",
+    "date": "2026-12-21",
+    "platform": "chatgpt",
+    "kind": "model-launch",
+    "title": "GPT-6.2 Cyber first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "GPT-6.2 Cyber — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
+    },
+    "model": "GPT-6.2 Cyber"
+  },
+  {
     "id": "seen-google-gemini-helium",
     "date": "2026-12-18",
     "platform": "gemini",
