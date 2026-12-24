@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-tencent-hy4-1-flash",
+    "date": "2026-12-24",
+    "platform": "yuanbao",
+    "kind": "model-launch",
+    "title": "Hy4.1 flash first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Hy4.1 flash — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/tencent/hy4.1-flash"
+    }
+  },
+  {
     "id": "seen-anthropic-claude-opus-5-6",
     "date": "2026-12-21",
     "platform": "claude",
