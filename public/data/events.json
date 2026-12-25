@@ -1,5 +1,19 @@
 [
   {
+    "id": "seen-moonshotai-kimi-k3-2-flash",
+    "date": "2026-12-25",
+    "platform": "kimi",
+    "kind": "model-launch",
+    "title": "Kimi K3.2 Flash first seen on OpenRouter",
+    "datePrecision": "day",
+    "dateKind": "first-seen",
+    "source": {
+      "title": "Kimi K3.2 Flash — OpenRouter model page",
+      "publisher": "OpenRouter",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+    }
+  },
+  {
     "id": "seen-tencent-hy4-1-flash",
     "date": "2026-12-24",
     "platform": "yuanbao",
